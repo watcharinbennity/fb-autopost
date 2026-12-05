@@ -1,26 +1,11 @@
 {
   "posts": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "slots": {
       "0900": {
         "attempts": 1,
         "result": "success",
-        "at": "09:04"
-      },
-      "1200": {
-        "attempts": 1,
-        "result": "success",
-        "at": "12:05"
-      },
-      "1830": {
-        "attempts": 1,
-        "result": "success",
-        "at": "18:32"
-      },
-      "2100": {
-        "attempts": 1,
-        "result": "success",
-        "at": "21:06"
+        "at": "09:03"
       }
     }
   },
