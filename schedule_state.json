@@ -3,9 +3,9 @@
     "date": "2026-12-08",
     "slots": {
       "0900": {
-        "attempts": 1,
-        "result": "failure",
-        "at": "09:03"
+        "attempts": 2,
+        "result": "success",
+        "at": "09:21"
       }
     }
   },
