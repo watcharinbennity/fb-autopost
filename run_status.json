@@ -1,10 +1,10 @@
 {
   "ben": {
     "date": "2027-01-01",
-    "result": "csv_error"
+    "result": "posted"
   },
   "smart": {
     "date": "2027-01-01",
-    "result": "csv_error"
+    "result": "posted"
   }
 }
